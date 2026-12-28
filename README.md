@@ -20,7 +20,7 @@
 
 ### 🔬 About Me
 
-- 🎓 **Undergraduate:** 3rd-year Electrical Engineering student at **Jadavpur University** (CGPA: 8.15).
+- 🎓 **Undergraduate:** 3rd-year Electrical Engineering student at **Jadavpur University** .
 - 🏛️ **Research:** Former Research Intern at **Bhabha Atomic Research Centre (BARC)** specializing in transformer-based 3D semantic segmentation for autonomous mobile robots (AMRs).
 - 🤖 **Robotics:** Core Software Member at **Jadavpur University Mechatronics Club** working on rover communication & object detection for the **International Rover Challenge (IRC)**.
 - 🏆 **Award Winner:** 1st Position at **IEEE Medhamanthan 2025** for *Netravaani* (Eye-Gaze Assistive Communication System).
